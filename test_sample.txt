@@ -1,0 +1,5 @@
+This is a test file for RMA analysis.
+It contains some suspicious strings like CreateRemoteThread and WriteProcessMemory.
+There are also network indicators like http://malicious-domain.com and 192.168.1.100.
+Registry keys: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+Some crypto functions: CryptEncrypt, AES, SHA256

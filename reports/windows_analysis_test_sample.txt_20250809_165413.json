@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "target_file": "test_sample.txt",
+    "analysis_file": "test_analysis\\test_sample.txt"
+  },
+  "file_info": {
+    "filename": "test_sample.txt",
+    "size": 336,
+    "md5": "f1cd04b765505314a23ceb745615765f",
+    "sha256": "7e1d5889996c55d0d4728527bf87b1b73b624d60b1788470676666e47cd5df4b",
+    "created": "2025-08-09T16:34:00.585743",
+    "modified": "2025-08-09T15:39:56.440867",
+    "is_text": true,
+    "text_content": "This is a test file for RMA analysis.\nIt contains some suspicious strings like CreateRemoteThread and WriteProcessMemory.\nThere are also network indicators like http://malicious-domain.com and 192.168.1.100.\nRegistry keys: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\nSome crypto functions: CryptEncrypt, AES, SHA256",
+    "mime_type": "text/plain",
+    "file_type": "text file"
+  },
+  "analysis_results": {
+    "strings": {
+      "total_strings": 5,
+      "all_strings": [
+        "This is a test file for RMA analysis.",
+        "It contains some suspicious strings like CreateRemoteThread and WriteProcessMemory.",
+        "There are also network indicators like http://malicious-domain.com and 192.168.1.100.",
+        "Registry keys: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "Some crypto functions: CryptEncrypt, AES, SHA256"
+      ],
+      "interesting_strings": [
+        {
+          "string": "It contains some suspicious strings like CreateRemoteThread and WriteProcessMemory.",
+          "keyword_matched": "CreateRemoteThread",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "There are also network indicators like http://malicious-domain.com and 192.168.1.100.",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "Registry keys: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "Some crypto functions: CryptEncrypt, AES, SHA256",
+          "keyword_matched": "CryptEncrypt",
+          "risk_level": "MEDIUM"
+        }
+      ],
+      "status": "success"
+    },
+    "hexdump": {
+      "hex_preview": [
+        "00000000  54 68 69 73 20 69 73 20 61 20 74 65 73 74 20 66  |This is a test f|",
+        "00000010  69 6c 65 20 66 6f 72 20 52 4d 41 20 61 6e 61 6c  |ile for RMA anal|",
+        "00000020  79 73 69 73 2e 0a 49 74 20 63 6f 6e 74 61 69 6e  |ysis..It contain|",
+        "00000030  73 20 73 6f 6d 65 20 73 75 73 70 69 63 69 6f 75  |s some suspiciou|",
+        "00000040  73 20 73 74 72 69 6e 67 73 20 6c 69 6b 65 20 43  |s strings like C|",
+        "00000050  72 65 61 74 65 52 65 6d 6f 74 65 54 68 72 65 61  |reateRemoteThrea|",
+        "00000060  64 20 61 6e 64 20 57 72 69 74 65 50 72 6f 63 65  |d and WriteProce|",
+        "00000070  73 73 4d 65 6d 6f 72 79 2e 0a 54 68 65 72 65 20  |ssMemory..There |",
+        "00000080  61 72 65 20 61 6c 73 6f 20 6e 65 74 77 6f 72 6b  |are also network|",
+        "00000090  20 69 6e 64 69 63 61 74 6f 72 73 20 6c 69 6b 65  | indicators like|",
+        "000000a0  20 68 74 74 70 3a 2f 2f 6d 61 6c 69 63 69 6f 75  | http://maliciou|",
+        "000000b0  73 2d 64 6f 6d 61 69 6e 2e 63 6f 6d 20 61 6e 64  |s-domain.com and|",
+        "000000c0  20 31 39 32 2e 31 36 38 2e 31 2e 31 30 30 2e 0a  | 192.168.1.100..|",
+        "000000d0  52 65 67 69 73 74 72 79 20 6b 65 79 73 3a 20 48  |Registry keys: H|",
+        "000000e0  4b 45 59 5f 4c 4f 43 41 4c 5f 4d 41 43 48 49 4e  |KEY_LOCAL_MACHIN|",
+        "000000f0  45 5c 53 4f 46 54 57 41 52 45 5c 4d 69 63 72 6f  |E\\SOFTWARE\\Micro|",
+        "00000100  73 6f 66 74 5c 57 69 6e 64 6f 77 73 5c 43 75 72  |soft\\Windows\\Cur|",
+        "00000110  72 65 6e 74 56 65 72 73 69 6f 6e 5c 52 75 6e 0a  |rentVersion\\Run.|",
+        "00000120  53 6f 6d 65 20 63 72 79 70 74 6f 20 66 75 6e 63  |Some crypto func|",
+        "00000130  74 69 6f 6e 73 3a 20 43 72 79 70 74 45 6e 63 72  |tions: CryptEncr|",
+        "00000140  79 70 74 2c 20 41 45 53 2c 20 53 48 41 32 35 36  |ypt, AES, SHA256|"
+      ],
+      "total_bytes": 336,
+      "status": "success"
+    },
+    "pattern_analysis": {
+      "patterns_found": {
+        "ip_addresses": {
+          "count": 1,
+          "matches": [
+            "192.168.1.100"
+          ]
+        },
+        "urls": {
+          "count": 1,
+          "matches": [
+            "http://malicious-domain.com"
+          ]
+        },
+        "registry_keys": {
+          "count": 1,
+          "matches": [
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\nSome crypto functions: CryptEncrypt, AES, SHA256"
+          ]
+        },
+        "api_functions": {
+          "count": 3,
+          "matches": [
+            "WriteProcessMemory",
+            "CryptEncrypt",
+            "CreateRemoteThread"
+          ]
+        },
+        "crypto_indicators": {
+          "count": 2,
+          "matches": [
+            "AES",
+            "SHA256"
+          ]
+        }
+      },
+      "status": "success"
+    },
+    "entropy": {
+      "error": "'float' object has no attribute 'bit_length'",
+      "status": "failed"
+    }
+  },
+  "security_findings": [
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: It contains some suspicious strings like CreateRemoteThread and WriteProcessMemory.",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: There are also network indicators like http://malicious-domain.com and 192.168.1.100.",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: Registry keys: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: Some crypto functions: CryptEncrypt, AES, SHA256",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Suspicious API Functions",
+      "severity": "HIGH",
+      "description": "Found 3 suspicious API function references",
+      "recommendation": "Analyze the context of these API calls for malicious intent",
+      "impact": "High risk of process injection, memory manipulation, or code execution"
+    },
+    {
+      "type": "Network Indicators",
+      "severity": "MEDIUM",
+      "description": "Found 1 URL references",
+      "recommendation": "Verify if these URLs are legitimate and safe",
+      "impact": "Potential data exfiltration or command and control communication"
+    },
+    {
+      "type": "Registry Manipulation",
+      "severity": "MEDIUM",
+      "description": "Found 1 registry key references",
+      "recommendation": "Check if registry modifications are authorized",
+      "impact": "Could indicate persistence mechanisms or system configuration changes"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Analysis Environment",
+      "recommendation": "Always analyze unknown files in isolated virtual machines or sandboxes",
+      "priority": "HIGH",
+      "rationale": "Prevents potential system compromise during analysis"
+    },
+    {
+      "category": "Multi-Engine Scanning",
+      "recommendation": "Scan files with multiple antivirus engines (VirusTotal, etc.) before analysis",
+      "priority": "HIGH",
+      "rationale": "Provides broader detection coverage for known threats"
+    },
+    {
+      "category": "Documentation",
+      "recommendation": "Document all findings and maintain detailed analysis logs",
+      "priority": "MEDIUM",
+      "rationale": "Enables knowledge sharing and future reference"
+    },
+    {
+      "category": "Immediate Action",
+      "recommendation": "Address 3 high-severity security findings immediately",
+      "priority": "CRITICAL",
+      "rationale": "High-risk findings indicate potential malicious activity"
+    },
+    {
+      "category": "Investigation",
+      "recommendation": "Investigate 4 medium-severity findings for context validation",
+      "priority": "HIGH",
+      "rationale": "Medium-risk findings may indicate suspicious but not necessarily malicious activity"
+    },
+    {
+      "category": "Code Analysis",
+      "recommendation": "Perform dynamic analysis to observe API function behavior",
+      "priority": "HIGH",
+      "rationale": "Understanding API usage context is crucial for threat assessment"
+    },
+    {
+      "category": "Network Security",
+      "recommendation": "Block identified URLs at network perimeter until verified safe",
+      "priority": "HIGH",
+      "rationale": "Prevents potential data exfiltration or malware communication"
+    }
+  ],
+  "timestamp": "20250809_165413",
+  "risk_assessment": {
+    "overall_risk_score": 50,
+    "risk_level": "HIGH",
+    "high_severity_findings": 3,
+    "medium_severity_findings": 4,
+    "low_severity_findings": 0
+  }
+}

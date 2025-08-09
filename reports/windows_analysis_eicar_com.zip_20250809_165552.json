@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "target_file": "eicar_com.zip",
+    "analysis_file": "test_analysis\\eicar_com.zip"
+  },
+  "file_info": {
+    "filename": "eicar_com.zip",
+    "size": 184,
+    "md5": "6ce6f415d8475545be5ba114f208b0ff",
+    "sha256": "2546dcffc5ad854d4ddc64fbf056871cd5a00f2471cb7a5bfd4ac23b6e9eedad",
+    "created": "2025-08-09T16:42:01.176826",
+    "modified": "2025-08-09T16:38:41.875940",
+    "is_text": true,
+    "text_content": "PK\u0003\u0004\n\u0000\u0000\u0000\u0000\u0000(<QhD\u0000\u0000\u0000D\u0000\u0000\u0000\t\u0000\u0000\u0000eicar.comX5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*PK\u0001\u0002\u0014\u0000\n\u0000\u0000\u0000\u0000\u0000(<QhD\u0000\u0000\u0000D\u0000\u0000\u0000\t\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000 \u0000\u0000\u0000\u0000\u0000eicar.comPK\u0005\u0006\u0000\u0000\u0000\u0000\u0001\u0000\u0001\u00007\u0000\u0000\u0000k\u0000\u0000\u0000\u0000\u0000",
+    "mime_type": "text/plain",
+    "file_type": "text file"
+  },
+  "analysis_results": {
+    "strings": {
+      "total_strings": 2,
+      "all_strings": [
+        "eicar.comX5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*PK",
+        "eicar.comPK"
+      ],
+      "interesting_strings": [],
+      "status": "success"
+    },
+    "hexdump": {
+      "hex_preview": [
+        "00000000  50 4b 03 04 0a 00 00 00 00 00 e0 98 b8 28 3c cf  |PK...........(<.|",
+        "00000010  51 68 44 00 00 00 44 00 00 00 09 00 00 00 65 69  |QhD...D.......ei|",
+        "00000020  63 61 72 2e 63 6f 6d 58 35 4f 21 50 25 40 41 50  |car.comX5O!P%@AP|",
+        "00000030  5b 34 5c 50 5a 58 35 34 28 50 5e 29 37 43 43 29  |[4\\PZX54(P^)7CC)|",
+        "00000040  37 7d 24 45 49 43 41 52 2d 53 54 41 4e 44 41 52  |7}$EICAR-STANDAR|",
+        "00000050  44 2d 41 4e 54 49 56 49 52 55 53 2d 54 45 53 54  |D-ANTIVIRUS-TEST|",
+        "00000060  2d 46 49 4c 45 21 24 48 2b 48 2a 50 4b 01 02 14  |-FILE!$H+H*PK...|",
+        "00000070  00 0a 00 00 00 00 00 e0 98 b8 28 3c cf 51 68 44  |..........(<.QhD|",
+        "00000080  00 00 00 44 00 00 00 09 00 00 00 00 00 00 00 01  |...D............|",
+        "00000090  00 20 00 ff 81 00 00 00 00 65 69 63 61 72 2e 63  |. .......eicar.c|",
+        "000000a0  6f 6d 50 4b 05 06 00 00 00 00 01 00 01 00 37 00  |omPK..........7.|",
+        "000000b0  00 00 6b 00 00 00 00 00                          |..k.....|"
+      ],
+      "total_bytes": 184,
+      "status": "success"
+    },
+    "pattern_analysis": {
+      "patterns_found": {},
+      "status": "success"
+    },
+    "entropy": {
+      "error": "'float' object has no attribute 'bit_length'",
+      "status": "failed"
+    }
+  },
+  "security_findings": [],
+  "recommendations": [
+    {
+      "category": "Analysis Environment",
+      "recommendation": "Always analyze unknown files in isolated virtual machines or sandboxes",
+      "priority": "HIGH",
+      "rationale": "Prevents potential system compromise during analysis"
+    },
+    {
+      "category": "Multi-Engine Scanning",
+      "recommendation": "Scan files with multiple antivirus engines (VirusTotal, etc.) before analysis",
+      "priority": "HIGH",
+      "rationale": "Provides broader detection coverage for known threats"
+    },
+    {
+      "category": "Documentation",
+      "recommendation": "Document all findings and maintain detailed analysis logs",
+      "priority": "MEDIUM",
+      "rationale": "Enables knowledge sharing and future reference"
+    }
+  ],
+  "timestamp": "20250809_165552",
+  "risk_assessment": {
+    "overall_risk_score": 0,
+    "risk_level": "LOW",
+    "high_severity_findings": 0,
+    "medium_severity_findings": 0,
+    "low_severity_findings": 0
+  }
+}

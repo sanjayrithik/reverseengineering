@@ -1,0 +1,775 @@
+{
+  "metadata": {
+    "target_file": "vulnerable_test_sample.txt",
+    "analysis_file": "test_analysis\\vulnerable_test_sample.txt"
+  },
+  "file_info": {
+    "filename": "vulnerable_test_sample.txt",
+    "size": 5448,
+    "md5": "66b7aab7c8e6f64054792c6cb804e951",
+    "sha256": "c6d3cfc76fdbb8b281586dcce6a12d41d74868911c340796ee994e05f72d86a8",
+    "created": "2025-08-09T17:07:36.114272",
+    "modified": "2025-08-09T17:07:12.166434",
+    "is_text": true,
+    "text_content": "This is a comprehensive vulnerable test file for reverse engineering analysis.\r\n\r\n=== SUSPICIOUS API FUNCTIONS ===\r\nCreateRemoteThread - Process injection technique\r\nWriteProcessMemory - Memory manipulation\r\nVirtualAlloc - Memory allocation for shellcode\r\nLoadLibrary - Dynamic library loading\r\nGetProcAddress - Function address resolution\r\nCreateProcess - Process creation\r\nOpenProcess - Process handle acquisition\r\nVirtualProtect - Memory protection changes\r\nSetWindowsHookEx - System hook installation\r\nCreateFile - File system access\r\nRegOpenKeyEx - Registry access\r\nRegSetValueEx - Registry modification\r\nNtCreateFile - Native API file creation\r\nZwCreateSection - Section object creation\r\nRtlCreateUserThread - Thread creation\r\n\r\n=== NETWORK INDICATORS ===\r\nCommand and Control servers:\r\nhttp://malicious-c2-server.com/payload\r\nhttps://evil-domain.net/backdoor.exe\r\nftp://attacker-server.org/data\r\nhttp://192.168.1.100:8080/shell\r\nhttps://10.0.0.50/exploit.php\r\ntcp://badactor.com:4444\r\nhttp://darkweb-site.onion/malware\r\n\r\nIP Addresses:\r\n192.168.1.100 - Internal network\r\n10.0.0.50 - Private range\r\n172.16.0.1 - Corporate network\r\n203.0.113.5 - Suspicious external IP\r\n198.51.100.10 - Known malicious IP\r\n8.8.8.8 - DNS server (potentially tunneling)\r\n\r\n=== REGISTRY PERSISTENCE ===\r\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\r\nHKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\r\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\r\nHKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce\r\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\r\nHKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\r\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\exefile\\shell\\open\\command\r\n\r\n=== SENSITIVE DATA EXPOSURE ===\r\nHardcoded credentials:\r\nusername: admin\r\npassword: P@ssw0rd123!\r\napi_key: sk-1234567890abcdef\r\nsecret_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\r\ndatabase_password: MySecretDBPass2023\r\nencryption_key: AES256_SECRET_KEY_12345\r\nssh_private_key: -----BEGIN RSA PRIVATE KEY-----\r\naws_access_key: AKIAIOSFODNN7EXAMPLE\r\naws_secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\r\n\r\nEmail addresses:\r\nadmin@vulnerable-company.com\r\nhacker@darkweb.onion\r\nvictim@target-org.net\r\n\r\n=== CRYPTOGRAPHIC INDICATORS ===\r\nEncryption algorithms:\r\nAES-256-CBC encryption detected\r\nRSA-2048 key pair generation\r\nSHA256 hash calculation\r\nMD5 checksum verification\r\nDES encryption (weak)\r\nRC4 stream cipher (deprecated)\r\nBlowfish cipher implementation\r\n3DES triple encryption\r\n\r\nHash values:\r\nMD5: 5d41402abc4b2a76b9719d911017c592\r\nSHA1: aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\r\nSHA256: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae\r\n\r\n=== FILE SYSTEM INDICATORS ===\r\nSuspicious file paths:\r\nC:\\Windows\\System32\\drivers\\malware.sys\r\nC:\\Users\\Public\\Downloads\\backdoor.exe\r\nC:\\Temp\\payload.dll\r\n%APPDATA%\\Microsoft\\Windows\\evil.exe\r\n%TEMP%\\dropper.bat\r\nC:\\ProgramData\\hidden_folder\\rootkit.exe\r\n\\\\.\\pipe\\malicious_pipe\r\n\r\n=== PROCESS INJECTION TECHNIQUES ===\r\nDLL Injection methods:\r\nSetWindowsHookEx injection\r\nManual DLL mapping\r\nProcess hollowing\r\nAtom bombing\r\nThread execution hijacking\r\nAPC injection\r\nLSASS memory dumping\r\n\r\n=== EVASION TECHNIQUES ===\r\nAnti-analysis methods:\r\nIsDebuggerPresent check\r\nCheckRemoteDebuggerPresent\r\nNtQueryInformationProcess\r\nGetTickCount timing check\r\nCPUID instruction detection\r\nVirtual machine detection\r\nSandbox evasion techniques\r\n\r\n=== MALWARE FAMILIES ===\r\nKnown malware signatures:\r\nEmotet banking trojan\r\nTrickBot credential stealer\r\nCobalt Strike beacon\r\nMetasploit payload\r\nMimikatz credential dumper\r\nPowerShell Empire agent\r\nLiving-off-the-land techniques\r\n\r\n=== SUSPICIOUS COMMANDS ===\r\nPowerShell commands:\r\npowershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden\r\nInvoke-Expression (New-Object Net.WebClient).DownloadString\r\nStart-Process -WindowStyle Hidden\r\nAdd-MpPreference -ExclusionPath\r\nSet-MpPreference -DisableRealtimeMonitoring\r\n\r\nCMD commands:\r\nschtasks /create /tn \"WindowsUpdate\" /tr \"malware.exe\"\r\nreg add HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\r\nnet user hacker P@ssw0rd /add\r\nnetsh advfirewall firewall add rule\r\nwmic process call create \"cmd.exe /c evil.bat\"\r\n\r\n=== OBFUSCATION PATTERNS ===\r\nBase64 encoded strings:\r\nTVqQAAMAAAAEAAAA//8AALgAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\r\ncG93ZXJzaGVsbC5leGUgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3M=\r\n\r\nHex encoded data:\r\n4d5a90000300000004000000ffff0000b800000000000000400000000000000000000000\r\n48656c6c6f20576f726c64\r\n\r\n=== VULNERABILITY EXPLOITS ===\r\nCVE references:\r\nCVE-2021-34527 (PrintNightmare)\r\nCVE-2020-1472 (Zerologon)\r\nCVE-2019-0708 (BlueKeep)\r\nCVE-2017-0144 (EternalBlue)\r\nCVE-2021-44228 (Log4Shell)\r\n\r\nExploit techniques:\r\nBuffer overflow exploitation\r\nReturn-oriented programming (ROP)\r\nJump-oriented programming (JOP)\r\nUse-after-free exploitation\r\nInteger overflow attacks\r\n\r\n=== NETWORK PROTOCOLS ===\r\nSuspicious network activity:\r\nIRC bot communication\r\nDNS tunneling detected\r\nHTTP POST to suspicious domains\r\nHTTPS certificate pinning bypass\r\nSMB lateral movement\r\nRDP brute force attempts\r\nSSH tunneling configuration\r\n\r\n=== PERSISTENCE MECHANISMS ===\r\nStartup folder modifications\r\nService installation\r\nScheduled task creation\r\nWMI event subscription\r\nCOM hijacking\r\nDLL search order hijacking\r\nImage file execution options\r\n\r\nThis file contains multiple layers of suspicious content for comprehensive testing.",
+    "mime_type": "text/plain",
+    "file_type": "text file"
+  },
+  "analysis_results": {
+    "strings": {
+      "total_strings": 157,
+      "all_strings": [
+        "This is a comprehensive vulnerable test file for reverse engineering analysis.",
+        "=== SUSPICIOUS API FUNCTIONS ===",
+        "CreateRemoteThread - Process injection technique",
+        "WriteProcessMemory - Memory manipulation",
+        "VirtualAlloc - Memory allocation for shellcode",
+        "LoadLibrary - Dynamic library loading",
+        "GetProcAddress - Function address resolution",
+        "CreateProcess - Process creation",
+        "OpenProcess - Process handle acquisition",
+        "VirtualProtect - Memory protection changes",
+        "SetWindowsHookEx - System hook installation",
+        "CreateFile - File system access",
+        "RegOpenKeyEx - Registry access",
+        "RegSetValueEx - Registry modification",
+        "NtCreateFile - Native API file creation",
+        "ZwCreateSection - Section object creation",
+        "RtlCreateUserThread - Thread creation",
+        "=== NETWORK INDICATORS ===",
+        "Command and Control servers:",
+        "http://malicious-c2-server.com/payload",
+        "https://evil-domain.net/backdoor.exe",
+        "ftp://attacker-server.org/data",
+        "http://192.168.1.100:8080/shell",
+        "https://10.0.0.50/exploit.php",
+        "tcp://badactor.com:4444",
+        "http://darkweb-site.onion/malware",
+        "IP Addresses:",
+        "192.168.1.100 - Internal network",
+        "10.0.0.50 - Private range",
+        "172.16.0.1 - Corporate network",
+        "203.0.113.5 - Suspicious external IP",
+        "198.51.100.10 - Known malicious IP",
+        "8.8.8.8 - DNS server (potentially tunneling)",
+        "=== REGISTRY PERSISTENCE ===",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+        "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services",
+        "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\exefile\\shell\\open\\command",
+        "=== SENSITIVE DATA EXPOSURE ===",
+        "Hardcoded credentials:",
+        "username: admin",
+        "password: P@ssw0rd123!",
+        "api_key: sk-1234567890abcdef",
+        "secret_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+        "database_password: MySecretDBPass2023",
+        "encryption_key: AES256_SECRET_KEY_12345",
+        "ssh_private_key: -----BEGIN RSA PRIVATE KEY-----",
+        "aws_access_key: AKIAIOSFODNN7EXAMPLE",
+        "aws_secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+        "Email addresses:",
+        "admin@vulnerable-company.com",
+        "hacker@darkweb.onion",
+        "victim@target-org.net",
+        "=== CRYPTOGRAPHIC INDICATORS ===",
+        "Encryption algorithms:",
+        "AES-256-CBC encryption detected",
+        "RSA-2048 key pair generation",
+        "SHA256 hash calculation",
+        "MD5 checksum verification",
+        "DES encryption (weak)",
+        "RC4 stream cipher (deprecated)",
+        "Blowfish cipher implementation",
+        "3DES triple encryption",
+        "Hash values:",
+        "MD5: 5d41402abc4b2a76b9719d911017c592",
+        "SHA1: aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d",
+        "SHA256: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+        "=== FILE SYSTEM INDICATORS ===",
+        "Suspicious file paths:",
+        "C:\\Windows\\System32\\drivers\\malware.sys",
+        "C:\\Users\\Public\\Downloads\\backdoor.exe",
+        "C:\\Temp\\payload.dll",
+        "%APPDATA%\\Microsoft\\Windows\\evil.exe",
+        "%TEMP%\\dropper.bat",
+        "C:\\ProgramData\\hidden_folder\\rootkit.exe",
+        "\\\\.\\pipe\\malicious_pipe",
+        "=== PROCESS INJECTION TECHNIQUES ===",
+        "DLL Injection methods:",
+        "SetWindowsHookEx injection",
+        "Manual DLL mapping",
+        "Process hollowing",
+        "Atom bombing",
+        "Thread execution hijacking",
+        "APC injection",
+        "LSASS memory dumping",
+        "=== EVASION TECHNIQUES ===",
+        "Anti-analysis methods:",
+        "IsDebuggerPresent check",
+        "CheckRemoteDebuggerPresent",
+        "NtQueryInformationProcess",
+        "GetTickCount timing check",
+        "CPUID instruction detection",
+        "Virtual machine detection",
+        "Sandbox evasion techniques",
+        "=== MALWARE FAMILIES ===",
+        "Known malware signatures:",
+        "Emotet banking trojan"
+      ],
+      "interesting_strings": [
+        {
+          "string": "=== SUSPICIOUS API FUNCTIONS ===",
+          "keyword_matched": "api",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "CreateRemoteThread - Process injection technique",
+          "keyword_matched": "CreateRemoteThread",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "WriteProcessMemory - Memory manipulation",
+          "keyword_matched": "WriteProcessMemory",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "VirtualAlloc - Memory allocation for shellcode",
+          "keyword_matched": "VirtualAlloc",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "LoadLibrary - Dynamic library loading",
+          "keyword_matched": "LoadLibrary",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "GetProcAddress - Function address resolution",
+          "keyword_matched": "GetProcAddress",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "RegOpenKeyEx - Registry access",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "RegSetValueEx - Registry modification",
+          "keyword_matched": "Registry",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "NtCreateFile - Native API file creation",
+          "keyword_matched": "api",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "http://malicious-c2-server.com/payload",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "https://evil-domain.net/backdoor.exe",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "ftp://attacker-server.org/data",
+          "keyword_matched": "ftp",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "http://192.168.1.100:8080/shell",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "https://10.0.0.50/exploit.php",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "http://darkweb-site.onion/malware",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "198.51.100.10 - Known malicious IP",
+          "keyword_matched": "malicious",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "=== REGISTRY PERSISTENCE ===",
+          "keyword_matched": "Registry",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\exefile\\shell\\open\\command",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "username: admin",
+          "keyword_matched": "admin",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "password: P@ssw0rd123!",
+          "keyword_matched": "password",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "api_key: sk-1234567890abcdef",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "secret_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+          "keyword_matched": "secret",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "database_password: MySecretDBPass2023",
+          "keyword_matched": "password",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "encryption_key: AES256_SECRET_KEY_12345",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "ssh_private_key: -----BEGIN RSA PRIVATE KEY-----",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "aws_access_key: AKIAIOSFODNN7EXAMPLE",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "aws_secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "admin@vulnerable-company.com",
+          "keyword_matched": "admin",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "AES-256-CBC encryption detected",
+          "keyword_matched": "AES",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "RSA-2048 key pair generation",
+          "keyword_matched": "key",
+          "risk_level": "HIGH"
+        },
+        {
+          "string": "SHA256 hash calculation",
+          "keyword_matched": "SHA256",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "SHA256: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae",
+          "keyword_matched": "SHA256",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "C:\\ProgramData\\hidden_folder\\rootkit.exe",
+          "keyword_matched": "root",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "\\\\.\\pipe\\malicious_pipe",
+          "keyword_matched": "malicious",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "IsDebuggerPresent check",
+          "keyword_matched": "debug",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "CheckRemoteDebuggerPresent",
+          "keyword_matched": "debug",
+          "risk_level": "LOW"
+        },
+        {
+          "string": "HTTP POST to suspicious domains",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "HTTPS certificate pinning bypass",
+          "keyword_matched": "http",
+          "risk_level": "MEDIUM"
+        },
+        {
+          "string": "SSH tunneling configuration",
+          "keyword_matched": "config",
+          "risk_level": "LOW"
+        }
+      ],
+      "status": "success"
+    },
+    "hexdump": {
+      "hex_preview": [
+        "00000000  54 68 69 73 20 69 73 20 61 20 63 6f 6d 70 72 65  |This is a compre|",
+        "00000010  68 65 6e 73 69 76 65 20 76 75 6c 6e 65 72 61 62  |hensive vulnerab|",
+        "00000020  6c 65 20 74 65 73 74 20 66 69 6c 65 20 66 6f 72  |le test file for|",
+        "00000030  20 72 65 76 65 72 73 65 20 65 6e 67 69 6e 65 65  | reverse enginee|",
+        "00000040  72 69 6e 67 20 61 6e 61 6c 79 73 69 73 2e 0d 0a  |ring analysis...|",
+        "00000050  0d 0a 3d 3d 3d 20 53 55 53 50 49 43 49 4f 55 53  |..=== SUSPICIOUS|",
+        "00000060  20 41 50 49 20 46 55 4e 43 54 49 4f 4e 53 20 3d  | API FUNCTIONS =|",
+        "00000070  3d 3d 0d 0a 43 72 65 61 74 65 52 65 6d 6f 74 65  |==..CreateRemote|",
+        "00000080  54 68 72 65 61 64 20 2d 20 50 72 6f 63 65 73 73  |Thread - Process|",
+        "00000090  20 69 6e 6a 65 63 74 69 6f 6e 20 74 65 63 68 6e  | injection techn|",
+        "000000a0  69 71 75 65 0d 0a 57 72 69 74 65 50 72 6f 63 65  |ique..WriteProce|",
+        "000000b0  73 73 4d 65 6d 6f 72 79 20 2d 20 4d 65 6d 6f 72  |ssMemory - Memor|",
+        "000000c0  79 20 6d 61 6e 69 70 75 6c 61 74 69 6f 6e 0d 0a  |y manipulation..|",
+        "000000d0  56 69 72 74 75 61 6c 41 6c 6c 6f 63 20 2d 20 4d  |VirtualAlloc - M|",
+        "000000e0  65 6d 6f 72 79 20 61 6c 6c 6f 63 61 74 69 6f 6e  |emory allocation|",
+        "000000f0  20 66 6f 72 20 73 68 65 6c 6c 63 6f 64 65 0d 0a  | for shellcode..|",
+        "00000100  4c 6f 61 64 4c 69 62 72 61 72 79 20 2d 20 44 79  |LoadLibrary - Dy|",
+        "00000110  6e 61 6d 69 63 20 6c 69 62 72 61 72 79 20 6c 6f  |namic library lo|",
+        "00000120  61 64 69 6e 67 0d 0a 47 65 74 50 72 6f 63 41 64  |ading..GetProcAd|",
+        "00000130  64 72 65 73 73 20 2d 20 46 75 6e 63 74 69 6f 6e  |dress - Function|",
+        "00000140  20 61 64 64 72 65 73 73 20 72 65 73 6f 6c 75 74  | address resolut|",
+        "00000150  69 6f 6e 0d 0a 43 72 65 61 74 65 50 72 6f 63 65  |ion..CreateProce|",
+        "00000160  73 73 20 2d 20 50 72 6f 63 65 73 73 20 63 72 65  |ss - Process cre|",
+        "00000170  61 74 69 6f 6e 0d 0a 4f 70 65 6e 50 72 6f 63 65  |ation..OpenProce|",
+        "00000180  73 73 20 2d 20 50 72 6f 63 65 73 73 20 68 61 6e  |ss - Process han|",
+        "00000190  64 6c 65 20 61 63 71 75 69 73 69 74 69 6f 6e 0d  |dle acquisition.|",
+        "000001a0  0a 56 69 72 74 75 61 6c 50 72 6f 74 65 63 74 20  |.VirtualProtect |",
+        "000001b0  2d 20 4d 65 6d 6f 72 79 20 70 72 6f 74 65 63 74  |- Memory protect|",
+        "000001c0  69 6f 6e 20 63 68 61 6e 67 65 73 0d 0a 53 65 74  |ion changes..Set|",
+        "000001d0  57 69 6e 64 6f 77 73 48 6f 6f 6b 45 78 20 2d 20  |WindowsHookEx - |",
+        "000001e0  53 79 73 74 65 6d 20 68 6f 6f 6b 20 69 6e 73 74  |System hook inst|",
+        "000001f0  61 6c 6c 61 74 69 6f 6e 0d 0a 43 72 65 61 74 65  |allation..Create|",
+        "00000200  46 69 6c 65 20 2d 20 46 69 6c 65 20 73 79 73 74  |File - File syst|",
+        "00000210  65 6d 20 61 63 63 65 73 73 0d 0a 52 65 67 4f 70  |em access..RegOp|",
+        "00000220  65 6e 4b 65 79 45 78 20 2d 20 52 65 67 69 73 74  |enKeyEx - Regist|",
+        "00000230  72 79 20 61 63 63 65 73 73 0d 0a 52 65 67 53 65  |ry access..RegSe|",
+        "00000240  74 56 61 6c 75 65 45 78 20 2d 20 52 65 67 69 73  |tValueEx - Regis|",
+        "00000250  74 72 79 20 6d 6f 64 69 66 69 63 61 74 69 6f 6e  |try modification|",
+        "00000260  0d 0a 4e 74 43 72 65 61 74 65 46 69 6c 65 20 2d  |..NtCreateFile -|",
+        "00000270  20 4e 61 74 69 76 65 20 41 50 49 20 66 69 6c 65  | Native API file|",
+        "00000280  20 63 72 65 61 74 69 6f 6e 0d 0a 5a 77 43 72 65  | creation..ZwCre|",
+        "00000290  61 74 65 53 65 63 74 69 6f 6e 20 2d 20 53 65 63  |ateSection - Sec|",
+        "000002a0  74 69 6f 6e 20 6f 62 6a 65 63 74 20 63 72 65 61  |tion object crea|",
+        "000002b0  74 69 6f 6e 0d 0a 52 74 6c 43 72 65 61 74 65 55  |tion..RtlCreateU|",
+        "000002c0  73 65 72 54 68 72 65 61 64 20 2d 20 54 68 72 65  |serThread - Thre|",
+        "000002d0  61 64 20 63 72 65 61 74 69 6f 6e 0d 0a 0d 0a 3d  |ad creation....=|",
+        "000002e0  3d 3d 20 4e 45 54 57 4f 52 4b 20 49 4e 44 49 43  |== NETWORK INDIC|",
+        "000002f0  41 54 4f 52 53 20 3d 3d 3d 0d 0a 43 6f 6d 6d 61  |ATORS ===..Comma|",
+        "00000300  6e 64 20 61 6e 64 20 43 6f 6e 74 72 6f 6c 20 73  |nd and Control s|",
+        "00000310  65 72 76 65 72 73 3a 0d 0a 68 74 74 70 3a 2f 2f  |ervers:..http://|",
+        "00000320  6d 61 6c 69 63 69 6f 75 73 2d 63 32 2d 73 65 72  |malicious-c2-ser|",
+        "00000330  76 65 72 2e 63 6f 6d 2f 70 61 79 6c 6f 61 64 0d  |ver.com/payload.|",
+        "00000340  0a 68 74 74 70 73 3a 2f 2f 65 76 69 6c 2d 64 6f  |.https://evil-do|",
+        "00000350  6d 61 69 6e 2e 6e 65 74 2f 62 61 63 6b 64 6f 6f  |main.net/backdoo|",
+        "00000360  72 2e 65 78 65 0d 0a 66 74 70 3a 2f 2f 61 74 74  |r.exe..ftp://att|",
+        "00000370  61 63 6b 65 72 2d 73 65 72 76 65 72 2e 6f 72 67  |acker-server.org|",
+        "00000380  2f 64 61 74 61 0d 0a 68 74 74 70 3a 2f 2f 31 39  |/data..http://19|",
+        "00000390  32 2e 31 36 38 2e 31 2e 31 30 30 3a 38 30 38 30  |2.168.1.100:8080|",
+        "000003a0  2f 73 68 65 6c 6c 0d 0a 68 74 74 70 73 3a 2f 2f  |/shell..https://|",
+        "000003b0  31 30 2e 30 2e 30 2e 35 30 2f 65 78 70 6c 6f 69  |10.0.0.50/exploi|",
+        "000003c0  74 2e 70 68 70 0d 0a 74 63 70 3a 2f 2f 62 61 64  |t.php..tcp://bad|",
+        "000003d0  61 63 74 6f 72 2e 63 6f 6d 3a 34 34 34 34 0d 0a  |actor.com:4444..|",
+        "000003e0  68 74 74 70 3a 2f 2f 64 61 72 6b 77 65 62 2d 73  |http://darkweb-s|",
+        "000003f0  69 74 65 2e 6f 6e 69 6f 6e 2f 6d 61 6c 77 61 72  |ite.onion/malwar|"
+      ],
+      "total_bytes": 5448,
+      "status": "success"
+    },
+    "pattern_analysis": {
+      "patterns_found": {
+        "ip_addresses": {
+          "count": 8,
+          "matches": [
+            "192.168.1.100",
+            "10.0.0.50",
+            "172.16.0.1",
+            "203.0.113.5",
+            "8.8.8.8",
+            "198.51.100.10"
+          ]
+        },
+        "urls": {
+          "count": 5,
+          "matches": [
+            "http://malicious-c2-server.com/payload",
+            "https://10.0.0.50/exploit.php",
+            "http://darkweb-site.onion/malware",
+            "https://evil-domain.net/backdoor.exe",
+            "http://192.168.1.100:8080/shell"
+          ]
+        },
+        "email_addresses": {
+          "count": 3,
+          "matches": [
+            "hacker@darkweb.onion",
+            "victim@target-org.net",
+            "admin@vulnerable-company.com"
+          ]
+        },
+        "registry_keys": {
+          "count": 1,
+          "matches": [
+            "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\nHKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce\nHKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\nHKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\exefile\\shell\\open\\command\n\n=== SENSITIVE DATA EXPOSURE ===\nHardcoded credentials:\nusername: admin\npassword: P@ssw0rd123!\napi_key: sk-1234567890abcdef\nsecret_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9\ndatabase_password: MySecretDBPass2023\nencryption_key: AES256_SECRET_KEY_12345\nssh_private_key: -----BEGIN RSA PRIVATE KEY-----\naws_access_key: AKIAIOSFODNN7EXAMPLE\naws_secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\n\nEmail addresses:\nadmin@vulnerable-company.com\nhacker@darkweb.onion\nvictim@target-org.net\n\n=== CRYPTOGRAPHIC INDICATORS ===\nEncryption algorithms:\nAES-256-CBC encryption detected\nRSA-2048 key pair generation\nSHA256 hash calculation\nMD5 checksum verification\nDES encryption (weak)\nRC4 stream cipher (deprecated)\nBlowfish cipher implementation\n3DES triple encryption\n\nHash values:\nMD5: 5d41402abc4b2a76b9719d911017c592\nSHA1: aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\nSHA256: 2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae\n\n=== FILE SYSTEM INDICATORS ===\nSuspicious file paths:\nC:\\Windows\\System32\\drivers\\malware.sys\nC:\\Users\\Public\\Downloads\\backdoor.exe\nC:\\Temp\\payload.dll\n%APPDATA%\\Microsoft\\Windows\\evil.exe\n%TEMP%\\dropper.bat\nC:\\ProgramData\\hidden_folder\\rootkit.exe\n"
+          ]
+        },
+        "file_paths": {
+          "count": 4,
+          "matches": [
+            "C:\\Temp\\payload.dll",
+            "C:\\ProgramData\\hidden_folder\\rootkit.exe",
+            "C:\\Windows\\System32\\drivers\\malware.sys",
+            "C:\\Users\\Public\\Downloads\\backdoor.exe"
+          ]
+        },
+        "api_functions": {
+          "count": 5,
+          "matches": [
+            "LoadLibrary",
+            "CreateRemoteThread",
+            "GetProcAddress",
+            "VirtualAlloc",
+            "WriteProcessMemory"
+          ]
+        },
+        "crypto_indicators": {
+          "count": 9,
+          "matches": [
+            "RC4",
+            "DES",
+            "SHA256",
+            "AES",
+            "RSA",
+            "MD5"
+          ]
+        }
+      },
+      "status": "success"
+    },
+    "entropy": {
+      "error": "'float' object has no attribute 'bit_length'",
+      "status": "failed"
+    }
+  },
+  "security_findings": [
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: CreateRemoteThread - Process injection technique",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: WriteProcessMemory - Memory manipulation",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: VirtualAlloc - Memory allocation for shellcode",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: RegOpenKeyEx - Registry access",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: RegSetValueEx - Registry modification",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: http://malicious-c2-server.com/payload",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: https://evil-domain.net/backdoor.exe",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: http://192.168.1.100:8080/shell",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: https://10.0.0.50/exploit.php",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: http://darkweb-site.onion/malware",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: === REGISTRY PERSISTENCE ===",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\RunOnce",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\exefile\\shell\\open\\command",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: password: P@ssw0rd123!",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: api_key: sk-1234567890abcdef",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: secret_token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: database_password: MySecretDBPass2023",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: encryption_key: AES256_SECRET_KEY_12345",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: ssh_private_key: -----BEGIN RSA PRIVATE KEY-----",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: aws_access_key: AKIAIOSFODNN7EXAMPLE",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: aws_secret_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "High-Risk API Function",
+      "severity": "HIGH",
+      "description": "Suspicious API function found: RSA-2048 key pair generation",
+      "recommendation": "Investigate the context and purpose of this API call",
+      "impact": "Could indicate malicious behavior or code injection attempts"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: HTTP POST to suspicious domains",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Potentially Suspicious Content",
+      "severity": "MEDIUM",
+      "description": "Potentially suspicious string: HTTPS certificate pinning bypass",
+      "recommendation": "Review the context and validate legitimacy",
+      "impact": "May indicate network communication or system access"
+    },
+    {
+      "type": "Suspicious API Functions",
+      "severity": "HIGH",
+      "description": "Found 5 suspicious API function references",
+      "recommendation": "Analyze the context of these API calls for malicious intent",
+      "impact": "High risk of process injection, memory manipulation, or code execution"
+    },
+    {
+      "type": "Network Indicators",
+      "severity": "MEDIUM",
+      "description": "Found 5 URL references",
+      "recommendation": "Verify if these URLs are legitimate and safe",
+      "impact": "Potential data exfiltration or command and control communication"
+    },
+    {
+      "type": "Registry Manipulation",
+      "severity": "MEDIUM",
+      "description": "Found 1 registry key references",
+      "recommendation": "Check if registry modifications are authorized",
+      "impact": "Could indicate persistence mechanisms or system configuration changes"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Analysis Environment",
+      "recommendation": "Always analyze unknown files in isolated virtual machines or sandboxes",
+      "priority": "HIGH",
+      "rationale": "Prevents potential system compromise during analysis"
+    },
+    {
+      "category": "Multi-Engine Scanning",
+      "recommendation": "Scan files with multiple antivirus engines (VirusTotal, etc.) before analysis",
+      "priority": "HIGH",
+      "rationale": "Provides broader detection coverage for known threats"
+    },
+    {
+      "category": "Documentation",
+      "recommendation": "Document all findings and maintain detailed analysis logs",
+      "priority": "MEDIUM",
+      "rationale": "Enables knowledge sharing and future reference"
+    },
+    {
+      "category": "Immediate Action",
+      "recommendation": "Address 21 high-severity security findings immediately",
+      "priority": "CRITICAL",
+      "rationale": "High-risk findings indicate potential malicious activity"
+    },
+    {
+      "category": "Investigation",
+      "recommendation": "Investigate 11 medium-severity findings for context validation",
+      "priority": "HIGH",
+      "rationale": "Medium-risk findings may indicate suspicious but not necessarily malicious activity"
+    },
+    {
+      "category": "Code Analysis",
+      "recommendation": "Perform dynamic analysis to observe API function behavior",
+      "priority": "HIGH",
+      "rationale": "Understanding API usage context is crucial for threat assessment"
+    },
+    {
+      "category": "Network Security",
+      "recommendation": "Block identified URLs at network perimeter until verified safe",
+      "priority": "HIGH",
+      "rationale": "Prevents potential data exfiltration or malware communication"
+    }
+  ],
+  "timestamp": "20250809_170736",
+  "risk_assessment": {
+    "overall_risk_score": 265,
+    "risk_level": "HIGH",
+    "high_severity_findings": 21,
+    "medium_severity_findings": 11,
+    "low_severity_findings": 0
+  }
+}
